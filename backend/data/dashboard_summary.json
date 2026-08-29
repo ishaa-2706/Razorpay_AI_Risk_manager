@@ -1,0 +1,14 @@
+{
+  "total_transactions": 118108,
+  "immediate_cases": 61,
+  "high_priority_cases": 6510,
+  "medium_priority_cases": 2858,
+  "low_priority_cases": 108679,
+  "critical_rings": 61,
+  "high_rings": 783,
+  "suspicious_networks": 2921,
+  "linked_transactions": 3973,
+  "isolated_transactions": 110370,
+  "mean_risk_score": 0.500004,
+  "maximum_risk_score": 0.999774
+}

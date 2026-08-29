@@ -1,0 +1,42 @@
+{
+  "model_type": "RandomForestClassifier",
+  "feature_count": 18,
+  "features": [
+    "TransactionDT",
+    "TransactionAmt",
+    "ProductCD",
+    "card1",
+    "card2",
+    "card5",
+    "addr1",
+    "P_emaildomain",
+    "R_emaildomain",
+    "id_30",
+    "id_31",
+    "id_33",
+    "DeviceType",
+    "DeviceInfo",
+    "card1_shared_count",
+    "addr1_shared_count",
+    "DeviceInfo_shared_count",
+    "connection_score"
+  ],
+  "risk_levels": {
+    "LOW": [
+      0,
+      25
+    ],
+    "MODERATE": [
+      25,
+      50
+    ],
+    "ELEVATED": [
+      50,
+      75
+    ],
+    "STRONG": [
+      75,
+      100
+    ]
+  }
+}

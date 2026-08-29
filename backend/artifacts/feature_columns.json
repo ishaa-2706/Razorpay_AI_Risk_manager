@@ -1,0 +1,20 @@
+[
+  "TransactionDT",
+  "TransactionAmt",
+  "ProductCD",
+  "card1",
+  "card2",
+  "card5",
+  "addr1",
+  "P_emaildomain",
+  "R_emaildomain",
+  "id_30",
+  "id_31",
+  "id_33",
+  "DeviceType",
+  "DeviceInfo",
+  "card1_shared_count",
+  "addr1_shared_count",
+  "DeviceInfo_shared_count",
+  "connection_score"
+]

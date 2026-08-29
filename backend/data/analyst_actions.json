@@ -1,0 +1,30 @@
+{
+  "3014741": {
+    "current_status": "CONFIRMED FRAUD",
+    "history": [
+      {
+        "status": "CONFIRMED FRAUD",
+        "notes": "Test analyst action submission",
+        "analyst_id": "Analyst-1",
+        "timestamp": "2026-08-29T08:05:40.909942Z"
+      }
+    ]
+  },
+  "3172382": {
+    "current_status": "CLEARED",
+    "history": [
+      {
+        "status": "CLEARED",
+        "notes": "",
+        "analyst_id": "Analyst-1",
+        "timestamp": "2026-08-29T10:18:18.314656Z"
+      },
+      {
+        "status": "CONFIRMED FRAUD",
+        "notes": "",
+        "analyst_id": "Analyst-1",
+        "timestamp": "2026-08-29T10:17:55.165878Z"
+      }
+    ]
+  }
+}
